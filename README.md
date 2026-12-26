@@ -6,17 +6,18 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **1** | 0 | 1 | 0 | `2026-12-26` |
+| **2** | 0 | 2 | 0 | `2026-12-26` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (1)
+### DSA (2)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [169. 4 Sum](./DSA/General/4-sum) | [JS](./DSA/General/4-sum/solution.js) | ⚪ Unspecified | `General` | `2026-12-26` |
+| 0002 | [36. Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [JS](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.js) | ⚪ Unspecified | `Arrays` | `2026-12-26` |
 
 ---
 
