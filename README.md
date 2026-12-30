@@ -6,19 +6,20 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **3** | 0 | 3 | 0 | `2026-12-27` |
+| **4** | 0 | 4 | 0 | `2026-12-30` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (3)
+### DSA (4)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [169. 4 Sum](./DSA/General/4-sum) | [JS](./DSA/General/4-sum/solution.js) | ⚪ Unspecified | `General` | `2026-12-26` |
 | 0002 | [12. Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [JS](./DSA/General/kadane's-algorithm/solution.js) | ⚪ Unspecified | `General` | `2026-12-27` |
-| 0003 | [36. Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [JS](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.js) | ⚪ Unspecified | `Arrays` | `2026-12-26` |
+| 0003 | [119. Majority Element-II](./DSA/General/majority-element-ii) | [JS](./DSA/General/majority-element-ii/solution.js) | ⚪ Unspecified | `General` | `2026-12-30` |
+| 0004 | [36. Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [JS](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.js) | ⚪ Unspecified | `Arrays` | `2026-12-26` |
 
 ---
 
